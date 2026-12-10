@@ -15,20 +15,11 @@ I work on **Couchbase Analytics / Columnar**, from the AsterixDB query engine up
 Lately: calling external HTTP APIs straight from SQL++ queries.
 
 ### Where I contribute
-<p>
-  <a href="https://github.com/apache/asterixdb">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=apache&repo=asterixdb&theme=github_dark&hide_border=true">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=apache&repo=asterixdb&hide_border=true" alt="apache/asterixdb" />
-    </picture>
-  </a>
-  <a href="https://github.com/couchbase/cbas-ui">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=couchbase&repo=cbas-ui&theme=github_dark&hide_border=true">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=couchbase&repo=cbas-ui&hide_border=true" alt="couchbase/cbas-ui" />
-    </picture>
-  </a>
-</p>
+| Repository | What I work on | |
+|---|---|---|
+| [**apache/asterixdb**](https://github.com/apache/asterixdb) | SQL++ query engine: external HTTP functions, runtime | ![stars](https://img.shields.io/github/stars/apache/asterixdb?style=flat&logo=apache) |
+| [**couchbase/cbas-ui**](https://github.com/couchbase/cbas-ui) | Analytics workbench in Couchbase Server | ![stars](https://img.shields.io/github/stars/couchbase/cbas-ui?style=flat&logo=couchbase) |
+| [**couchbase/columnar-ui-v1**](https://github.com/couchbase/columnar-ui-v1) | Columnar UI and its tests | ![stars](https://img.shields.io/github/stars/couchbase/columnar-ui-v1?style=flat&logo=couchbase) |
 
 <details>
 <summary><b>Recent work</b> (click to expand)</summary>
