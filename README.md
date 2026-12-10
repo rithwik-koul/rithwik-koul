@@ -12,7 +12,6 @@
 
 ### About me
 I work on **Couchbase Analytics / Columnar**, from the AsterixDB query engine up to the UI.
-Lately: calling external HTTP APIs straight from SQL++ queries.
 
 ### Where I contribute
 | Repository | What I work on | |
