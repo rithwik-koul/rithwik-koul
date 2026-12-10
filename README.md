@@ -13,6 +13,8 @@
 ### About me
 I work on **Couchbase Analytics / Columnar**, from the AsterixDB query engine up to the UI.
 
+Personal projects live on my other account: [**@riki47**](https://github.com/riki47)
+
 ### Where I contribute
 | Repository | What I work on | |
 |---|---|---|
